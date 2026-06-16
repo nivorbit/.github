@@ -4,12 +4,12 @@ Welcome to **Nivorbit Technology** — we craft scalable, secure, and intelligen
 
 ---
 
-## ⭐ Featured Product — NivQ
+## ⭐ Featured Product — nivq
 
 **Talk to your data. Your data, always under your control.**
 
-[**NivQ**](https://nivq.ai) is a governed, agentic AI data platform for teams that work with
-sensitive data. Ask questions in plain language — NivQ queries your database, builds charts,
+[**nivq**](https://nivq.ai) is a governed, agentic AI data platform for teams that work with
+sensitive data. Ask questions in plain language — nivq queries your database, builds charts,
 and prepares reports in seconds. No SQL required.
 
 - 🔒 **Reads, never writes** — SELECT-only, enforced at the SQL-parser level
