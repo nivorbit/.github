@@ -4,6 +4,26 @@ Welcome to **Nivorbit Technology** — we craft scalable, secure, and intelligen
 
 ---
 
+## ⭐ Featured Product — NivQ
+
+**Talk to your data. Your data, always under your control.**
+
+[**NivQ**](https://nivq.ai) is a governed, agentic AI data platform for teams that work with
+sensitive data. Ask questions in plain language — NivQ queries your database, builds charts,
+and prepares reports in seconds. No SQL required.
+
+- 🔒 **Reads, never writes** — SELECT-only, enforced at the SQL-parser level
+- 📋 **Every query logged** — full audit trail, one-click export for auditors
+- 🏠 **Data sovereignty** — self-host on your own infra; run a local model so nothing leaves your network
+- 🧩 **Tested isolation** — five independent multi-tenant security layers, each verified by automated tests
+- 🤖 **Bring your own model** — OpenAI, Claude, Gemini, Mistral, or fully local
+
+Currently in **open beta** · 5-minute setup · no credit card
+
+### 🌐 [nivq.ai](https://nivq.ai)
+
+---
+
 ## 💡 Who We Are
 Nivorbit Technology is a software company based in **Istanbul, Turkey**, focused on delivering high-performance digital products in sectors such as:
 
@@ -25,7 +45,7 @@ Nivorbit Technology is a software company based in **Istanbul, Turkey**, focused
 
 ## 👨‍💻 Tech Stack
 
-- `Java`, `Spring Boot 3`, `Kotlin`
+- `Java`, `Spring Boot`, `Kotlin`
 - `.NET 8/9`, `Entity Framework`
 - `PostgreSQL`, `MongoDB`, `Kafka`
 - `React`, `TailwindCSS`, `TypeScript`
@@ -39,7 +59,7 @@ Nivorbit Technology is a software company based in **Istanbul, Turkey**, focused
 We partner with companies and organizations that want to scale their operations through robust software. If you’d like to work with us:
 
 📧 [contact@nivorbit.com](mailto:contact@nivorbit.com)  
-🌐 [https://nivorbit.com](https://nivorbit.com)
+🌐 [https://nivorbit.com](https://nivorbit.com) · 🛰️ [https://nivq.ai](https://nivq.ai)
 
 ---
 
