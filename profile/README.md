@@ -24,6 +24,26 @@ Currently in **open beta** · 5-minute setup · no credit card
 
 ---
 
+## ⭐ Featured Product — orbtrace
+
+**Self-hosted observability. We tell you the cause.**
+
+[**orbtrace**](https://orbtrace.com) is the self-hosted observability platform built for SRE
+teams. It unifies **logs, traces, and metrics**, then goes further — pinpointing *why* things
+broke, not just *that* they broke. Runs entirely inside your network.
+
+- 🧠 **Causal RCA** — surfaces the root cause of an incident, not just correlated symptoms
+- ⏪ **Time-Travel Replay** — step back through system state to see what actually happened
+- 🤖 **Bring your own model** — Claude, OpenAI, Azure OpenAI, Google Gemini, or a local Ollama
+- 🏠 **On-prem only** — air-gapped friendly; OpenTelemetry-native; nothing leaves your network
+- 📦 **Your platform team's call** — deploy with Docker Compose, Helm, or Ansible
+
+Powered by **OpenTelemetry** & **Apache Doris**
+
+### 🌐 [orbtrace.com](https://orbtrace.com)
+
+---
+
 ## 💡 Who We Are
 Nivorbit Technology is a software company based in **Istanbul, Turkey**, focused on delivering high-performance digital products in sectors such as:
 
@@ -59,7 +79,7 @@ Nivorbit Technology is a software company based in **Istanbul, Turkey**, focused
 We partner with companies and organizations that want to scale their operations through robust software. If you’d like to work with us:
 
 📧 [contact@nivorbit.com](mailto:contact@nivorbit.com)  
-🌐 [https://nivorbit.com](https://nivorbit.com) · 🛰️ [https://nivq.ai](https://nivq.ai)
+🌐 [https://nivorbit.com](https://nivorbit.com) · 🛰️ [https://nivq.ai](https://nivq.ai) · 🔭 [https://orbtrace.com](https://orbtrace.com)
 
 ---
 
